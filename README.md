@@ -7,8 +7,7 @@
 ### ANDIKA PRATAMA
 **Web Developer · Indonesia**
 
-<img src="https://komarev.com/ghpvc/?username=BetaBee2312&label=PROFILE%20VIEWS&color=8b7d6b&style=flat-square" alt="Profile views">
-
+<img src="https://komarev.com/ghpvc/?username=BetaBee2312&label=PROFILE+VIEWS&color=8b7d6b&style=flat-square&base=100000" />
 </div>
 
 ---
