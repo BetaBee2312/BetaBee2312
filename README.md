@@ -1,70 +1,100 @@
 <div align="center">
 
-<img src="assets/banner2.svg" width="100%" alt="Andika Pratama | Web Developer">
+<img src="assets/banner2.svg" width="100%" alt="Petra Ral - Survey Corps banner">
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-BetaBee2312-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BetaBee2312)
-[![Profile Views](https://komarev.com/ghpvc/?username=BetaBee2312&style=for-the-badge&color=64748b&label=PROFILE+VIEWS)](https://github.com/BetaBee2312)
+<a href="https://github.com/BetaBee2312">
+  <img src="https://img.shields.io/badge/GitHub-BetaBee2312-252525?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</a>
+<img src="https://komarev.com/ghpvc/?username=BetaBee2312&style=flat-square&color=8b7d6b&label=PROFILE+VISITORS" alt="Profile visitors">
+
+<br><br>
+
+**WEB DEVELOPER · INDONESIA**
+
+*Building useful things, one commit at a time.*
 
 </div>
 
 ---
 
-## ⚔️ ABOUT ME
+<table>
+<tr>
+<td width="58%" valign="top">
 
-> *“Dedicate your heart.”*
+### ABOUT
 
-I'm **Andika Pratama**, a web developer from Indonesia. I enjoy building practical applications, exploring new technologies, and turning complicated workflows into simple digital experiences.
+I'm **Andika Pratama**, a web developer who enjoys turning practical needs into useful web applications.
 
-- 🧩 Building web applications and internal tools
-- 💻 Working across frontend, backend, and database
-- 🛠️ Interested in clean architecture and useful interfaces
-- 🌱 Always learning, always improving
+- Developing web-based tools and dashboards
+- Exploring frontend and backend development
+- Designing clean interfaces and structured databases
+- Learning through building real projects
 
-## 🧰 TECHNOLOGY ARSENAL
+</td>
+<td width="42%" valign="top">
+
+### CURRENT FOCUS
+
+- **Frontend** — responsive UI
+- **Backend** — PHP, APIs
+- **Database** — MySQL
+- **Frameworks** — Next.js, React
+
+</td>
+</tr>
+</table>
+
+## TECH STACK
 
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=php,js,ts,html,css&theme=dark" alt="PHP, JavaScript, TypeScript, HTML and CSS">
+**LANGUAGES**
 
-### Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=nextjs,react,bootstrap,tailwind,jquery&theme=dark" alt="Next.js, React, Bootstrap, Tailwind and jQuery">
+<img src="https://skillicons.dev/icons?i=php,js,ts,html,css&theme=dark" alt="PHP JavaScript TypeScript HTML CSS">
 
-### Database & Developer Tools
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma&theme=dark" alt="MySQL, Git, GitHub, VS Code and Figma">
+**FRAMEWORKS & LIBRARIES**
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,bootstrap,tailwind,jquery&theme=dark" alt="Next.js React Bootstrap Tailwind jQuery">
+
+**DATABASE & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma&theme=dark" alt="MySQL Git GitHub VS Code Figma">
 
 </div>
 
-## 🛡️ CURRENT OPERATIONS
-
-| Division | Focus |
-|:--|:--|
-| **Frontend** | Responsive UI, component-based interfaces |
-| **Backend** | PHP, API development, server-side logic |
-| **Database** | MySQL, relational data, query design |
-| **Projects** | Admin dashboards, inventory systems, interactive web apps |
-
-## 📊 RECONNAISSANCE REPORT
+## SELECTED INTERESTS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BetaBee2312&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&bg_color=0D1117&title_color=C9D1D9&icon_color=8B949E&text_color=8B949E" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BetaBee2312&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E" alt="Most used languages">
+
+| APPLICATIONS | ENGINEERING | EXPERIENCE |
+|:---:|:---:|:---:|
+| Admin dashboards | Backend logic | Responsive design |
+| Inventory systems | Database design | Clean interfaces |
+| Interactive web apps | API integration | User experience |
+
 </div>
 
+## GITHUB ANALYTICS
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=BetaBee2312&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8B949E&fire=C9D1D9&currStreakLabel=C9D1D9" alt="GitHub streak">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=BetaBee2312&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&bg_color=0d1117&title_color=d6c8b5&icon_color=a99479&text_color=c9c1b6" alt="GitHub statistics">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BetaBee2312&layout=compact&hide_border=true&bg_color=0d1117&title_color=d6c8b5&text_color=c9c1b6" alt="Most used languages">
+  <br>
+  <img width="70%" src="https://streak-stats.demolab.com?user=BetaBee2312&hide_border=true&background=0d1117&ring=a99479&fire=d6c8b5&currStreakLabel=d6c8b5&sideLabels=c9c1b6&dates=8b8175&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak">
 </div>
 
-## 🔗 ESTABLISH CONTACT
+## CONNECT
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BetaBee2312)
+<a href="https://github.com/BetaBee2312">
+  <img src="https://img.shields.io/badge/Explore%20my%20repositories-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+</a>
 
-<br>
+<br><br>
 
-<sub>自由のために戦え · Built with discipline, curiosity, and code.</sub>
+<sub>「Dedicate your heart.」 · Made with curiosity and code.</sub>
 
 </div>
