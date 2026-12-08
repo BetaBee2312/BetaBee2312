@@ -16,7 +16,7 @@
 
 I'm **Andika Pratama**, an IT student and aspiring web developer from **Bandung, West Java, Indonesia**. I have a vocational background in **Software Engineering (Rekayasa Perangkat Lunak / RPL)** and an interest in building web applications that solve practical problems.
 
-Before focusing more deeply on development, I gained work experience as a **Cashier** and **Merchandiser**. Those roles gave me a practical perspective on daily operations, organization, and the importance of reliable systems.
+I work in **Marketing**, with responsibilities that also involve **Marketing IT Support**. This experience connects day-to-day marketing operations with practical technical problem-solving and digital tools.
 
 ### Background
 
@@ -24,7 +24,7 @@ Before focusing more deeply on development, I gained work experience as a **Cash
 |:--|:--|
 | **Education** | Information Technology — STMIK Mardira Indonesia |
 | **Vocational background** | Software Engineering (RPL) — SMK LPPM RI |
-| **Previous experience** | Cashier · Merchandiser |
+| **Work** | Marketing · Marketing IT Support |
 | **Location** | Bandung, West Java, Indonesia |
 | **Interests** | Web development · UI implementation · Database management |
 
