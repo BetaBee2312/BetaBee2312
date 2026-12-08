@@ -1,100 +1,66 @@
 <div align="center">
 
-<img src="assets/banner2.svg" width="100%" alt="Petra Ral - Survey Corps banner">
+<img src="assets/banner2.svg" width="100%" alt="Petra Ral — Survey Corps">
 
 <br>
 
-<a href="https://github.com/BetaBee2312">
-  <img src="https://img.shields.io/badge/GitHub-BetaBee2312-252525?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-</a>
-<img src="https://komarev.com/ghpvc/?username=BetaBee2312&style=flat-square&color=8b7d6b&label=PROFILE+VISITORS" alt="Profile visitors">
+### ANDIKA PRATAMA
+**Web Developer · Indonesia**
 
-<br><br>
-
-**WEB DEVELOPER · INDONESIA**
-
-*Building useful things, one commit at a time.*
+<img src="https://komarev.com/ghpvc/?username=BetaBee2312&label=PROFILE%20VIEWS&color=8b7d6b&style=flat-square" alt="Profile views">
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+### About me
 
-### ABOUT
+- 🔭 I'm building practical web applications, dashboards, and internal tools.
+- 🌱 I'm exploring modern full-stack development with Next.js and TypeScript.
+- 💬 Ask me about **PHP, JavaScript, MySQL, and web development**.
+- ⚡ Fun fact: The Survey Corps aesthetic made it all the way into my profile.
 
-I'm **Andika Pratama**, a web developer who enjoys turning practical needs into useful web applications.
+### Connect with me
 
-- Developing web-based tools and dashboards
-- Exploring frontend and backend development
-- Designing clean interfaces and structured databases
-- Learning through building real projects
+<p align="left">
+  <a href="https://github.com/BetaBee2312" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40">
+  </a>
+</p>
 
-</td>
-<td width="42%" valign="top">
+### Languages and tools
 
-### CURRENT FOCUS
+<p align="left">
+  <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=php" alt="PHP" width="40" height="40"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="40" height="40"></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="40" height="40"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="40" height="40"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="40" height="40"></a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="40" height="40"></a>
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=react" alt="React" width="40" height="40"></a>
+  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" width="40" height="40"></a>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="40" height="40"></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40"></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"></a>
+  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"></a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="40" height="40"></a>
+</p>
 
-- **Frontend** — responsive UI
-- **Backend** — PHP, APIs
-- **Database** — MySQL
-- **Frameworks** — Next.js, React
+### GitHub stats
 
-</td>
-</tr>
-</table>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BetaBee2312&show_icons=true&hide_border=true&rank_icon=github&locale=en&bg_color=0d1117&title_color=d6c8b5&icon_color=a99479&text_color=c9c1b6" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BetaBee2312&layout=compact&hide_border=true&locale=en&bg_color=0d1117&title_color=d6c8b5&text_color=c9c1b6" alt="Top languages">
+</p>
 
-## TECH STACK
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=php,js,ts,html,css&theme=dark" alt="PHP JavaScript TypeScript HTML CSS">
-
-**FRAMEWORKS & LIBRARIES**
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,bootstrap,tailwind,jquery&theme=dark" alt="Next.js React Bootstrap Tailwind jQuery">
-
-**DATABASE & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma&theme=dark" alt="MySQL Git GitHub VS Code Figma">
-
-</div>
-
-## SELECTED INTERESTS
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BetaBee2312&hide_border=true&background=0d1117&ring=a99479&fire=d6c8b5&currStreakLabel=d6c8b5&sideLabels=c9c1b6&dates=8b8175&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak">
+</p>
 
 <div align="center">
 
-| APPLICATIONS | ENGINEERING | EXPERIENCE |
-|:---:|:---:|:---:|
-| Admin dashboards | Backend logic | Responsive design |
-| Inventory systems | Database design | Clean interfaces |
-| Interactive web apps | API integration | User experience |
+*「Dedicate your heart.」*
 
-</div>
-
-## GITHUB ANALYTICS
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=BetaBee2312&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&bg_color=0d1117&title_color=d6c8b5&icon_color=a99479&text_color=c9c1b6" alt="GitHub statistics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BetaBee2312&layout=compact&hide_border=true&bg_color=0d1117&title_color=d6c8b5&text_color=c9c1b6" alt="Most used languages">
-  <br>
-  <img width="70%" src="https://streak-stats.demolab.com?user=BetaBee2312&hide_border=true&background=0d1117&ring=a99479&fire=d6c8b5&currStreakLabel=d6c8b5&sideLabels=c9c1b6&dates=8b8175&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak">
-</div>
-
-## CONNECT
-
-<div align="center">
-
-<a href="https://github.com/BetaBee2312">
-  <img src="https://img.shields.io/badge/Explore%20my%20repositories-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
-</a>
-
-<br><br>
-
-<sub>「Dedicate your heart.」 · Made with curiosity and code.</sub>
+<sub>Built with curiosity, consistency, and code.</sub>
 
 </div>
