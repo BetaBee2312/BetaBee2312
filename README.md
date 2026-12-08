@@ -14,25 +14,19 @@
 
 ### About me
 
-I'm **Andika Pratama**, an IT student and web developer from Indonesia. I work on practical tools that improve everyday operations, especially inventory management, reporting, and internal business workflows.
+I'm **Andika Pratama**, an IT student and aspiring web developer from **Bandung, West Java, Indonesia**. I have a vocational background in **Software Engineering (Rekayasa Perangkat Lunak / RPL)** and an interest in building web applications that solve practical problems.
 
-My development journey combines hands-on work in marketing operations with software development. I enjoy understanding the actual workflow first, then building a solution around it, from database design and backend logic to the interface people use every day.
+Before focusing more deeply on development, I gained work experience as a **Cashier** and **Merchandiser**. Those roles gave me a practical perspective on daily operations, organization, and the importance of reliable systems.
 
-- 🎓 **Education:** Information Technology student at STMIK Mardira Indonesia; vocational background in Software Engineering (RPL).
-- 💼 **Professional experience:** Marketing Administration & IT Support at PT. Griya Pratama.
-- 💻 **Development focus:** Full-stack web applications, internal systems, dashboards, and workflow automation.
-- 🧩 **Currently exploring:** Next.js, React, TypeScript, PHP, and MySQL.
-- 🌏 **Based in:** Bandung, West Java, Indonesia.
+### Background
 
-### Featured projects
-
-| Project | What it does | Stack |
-|:--|:--|:--|
-| [Gudang Marketing](https://github.com/BetaBee2312/gudang-next) | Inventory, stock allocation, branch handovers, reporting, and an internal AI assistant | Next.js, React, TypeScript, MySQL |
-| [Kontes Display](https://github.com/BetaBee2312/kontes-display) | Branch event documentation, photo uploads, admin dashboard, and Excel reporting | Next.js, React, TypeScript, MySQL |
-| [Barcode Hunting](https://github.com/BetaBee2312/barcode-hunter) | Multi-branch barcode-scanning game with sessions, timers, leaderboard, and admin tools | PHP, MySQL, Bootstrap |
-| [Rekap PPBJ](https://github.com/BetaBee2312/rekap-ppbj) | Marketing reporting dashboard with Google Sheets synchronization and Excel exports | Next.js, TypeScript, MySQL |
-| [Portfolio](https://github.com/BetaBee2312/portfolio-dika) | Personal portfolio presenting selected projects and technical journey | Next.js, React, TypeScript |
+| | |
+|:--|:--|
+| **Education** | Information Technology — STMIK Mardira Indonesia |
+| **Vocational background** | Software Engineering (RPL) — SMK LPPM RI |
+| **Previous experience** | Cashier · Merchandiser |
+| **Location** | Bandung, West Java, Indonesia |
+| **Interests** | Web development · UI implementation · Database management |
 
 ### Connect with me
 
