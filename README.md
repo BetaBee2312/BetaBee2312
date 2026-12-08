@@ -14,10 +14,25 @@
 
 ### About me
 
-- 🔭 I'm building practical web applications, dashboards, and internal tools.
-- 🌱 I'm exploring modern full-stack development with Next.js and TypeScript.
-- 💬 Ask me about **PHP, JavaScript, MySQL, and web development**.
-- ⚡ Fun fact: The Survey Corps aesthetic made it all the way into my profile.
+I'm **Andika Pratama**, an IT student and web developer from Indonesia. I work on practical tools that improve everyday operations, especially inventory management, reporting, and internal business workflows.
+
+My development journey combines hands-on work in marketing operations with software development. I enjoy understanding the actual workflow first, then building a solution around it, from database design and backend logic to the interface people use every day.
+
+- 🎓 **Education:** Information Technology student at STMIK Mardira Indonesia; vocational background in Software Engineering (RPL).
+- 💼 **Professional experience:** Marketing Administration & IT Support at PT. Griya Pratama.
+- 💻 **Development focus:** Full-stack web applications, internal systems, dashboards, and workflow automation.
+- 🧩 **Currently exploring:** Next.js, React, TypeScript, PHP, and MySQL.
+- 🌏 **Based in:** Bandung, West Java, Indonesia.
+
+### Featured projects
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| [Gudang Marketing](https://github.com/BetaBee2312/gudang-next) | Inventory, stock allocation, branch handovers, reporting, and an internal AI assistant | Next.js, React, TypeScript, MySQL |
+| [Kontes Display](https://github.com/BetaBee2312/kontes-display) | Branch event documentation, photo uploads, admin dashboard, and Excel reporting | Next.js, React, TypeScript, MySQL |
+| [Barcode Hunting](https://github.com/BetaBee2312/barcode-hunter) | Multi-branch barcode-scanning game with sessions, timers, leaderboard, and admin tools | PHP, MySQL, Bootstrap |
+| [Rekap PPBJ](https://github.com/BetaBee2312/rekap-ppbj) | Marketing reporting dashboard with Google Sheets synchronization and Excel exports | Next.js, TypeScript, MySQL |
+| [Portfolio](https://github.com/BetaBee2312/portfolio-dika) | Personal portfolio presenting selected projects and technical journey | Next.js, React, TypeScript |
 
 ### Connect with me
 
