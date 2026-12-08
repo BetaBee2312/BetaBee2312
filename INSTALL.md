@@ -1,20 +1,15 @@
 # GitHub Profile README
 
-## Cara memasang
+## Instalasi
 
-1. Buka GitHub dan buat repository baru dengan nama yang **persis sama** dengan username akun.
-   Untuk akun `BetaBee2312`, nama repository-nya harus `BetaBee2312`.
-2. Atur repository menjadi **Public**.
-3. Pastikan opsi **Add a README file** tidak dicentang jika README akan diunggah dari paket ini.
-4. Ekstrak ZIP ini.
-5. Upload `README.md` ke root repository, lalu commit perubahan.
+1. Pastikan repository profil bernama persis `BetaBee2312` dan bersifat Public.
+2. Ekstrak ZIP ini.
+3. Upload `README.md` dan folder `assets` ke root repository.
+4. Commit perubahan. GitHub akan menampilkan README di halaman profil.
 
-GitHub akan menampilkan README tersebut di halaman profil.
+## Catatan
 
-## Kustomisasi
-
-- Ganti `Andika Pratama` jika ingin memakai nama tampilan lain.
-- Ganti `BetaBee2312` pada URL badge dan statistik jika username akun berubah.
-- Hapus teknologi yang belum digunakan atau tidak ingin ditampilkan.
-- Ikon teknologi dimuat dari `skillicons.dev`; statistik dimuat dari `github-readme-stats.vercel.app`.
-  Karena berasal dari layanan eksternal, tampilan ikon/statistik bergantung pada ketersediaan layanan tersebut.
+- Jangan pisahkan `README.md` dari folder `assets`, karena banner menggunakan path relatif `assets/banner.svg`.
+- Ikon teknologi dimuat dari skillicons.dev.
+- Statistik dimuat dari layanan pihak ketiga (GitHub Readme Stats dan Streak Stats), sehingga sewaktu-waktu bisa mengalami gangguan.
+- Hapus atau ubah teknologi yang tidak lagi ingin ditampilkan.
